@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "FieldBook",
+    "slug": "FieldBook",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "fieldbook",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "assetBundlePatterns": [
+      "assets/images/icon.png",
+      "assets/images/adaptive-icon.png",
+      "assets/images/favicon.png",
+      "assets/images/splash-icon.png"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.chowdhurysudip.fieldbook"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.chowdhurysudip.fieldbook"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "c4f4dac3-b4fd-4cf9-a35b-2dd2b5d61c90"
+      }
+    }
+  }
+}
